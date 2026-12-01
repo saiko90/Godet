@@ -7,12 +7,13 @@ import { intervalles } from './intervalles';
 import { location } from './location';
 import { modele } from './modele';
 import { obligation } from './obligation';
+import { revente } from './revente';
 import type { Guide, GuideContent } from './types';
 
 export type { Guide, GuideContent, GuideSection, GuideTable } from './types';
 
 /** Ordre d'affichage dans la page des guides et dans les liens « À lire aussi ». */
-export const GUIDES: readonly Guide[] = [carnet, modele, obligation, location, intervalles, couts, controles];
+export const GUIDES: readonly Guide[] = [carnet, modele, obligation, location, intervalles, couts, controles, revente];
 
 export function guideBySlug(locale: AppLocale, slug: string): Guide | undefined {
   return GUIDES.find((g) => g.content[locale].slug === slug);
